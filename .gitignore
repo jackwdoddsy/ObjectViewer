@@ -1,0 +1,11 @@
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+Makefile
+cmake_install.cmake
+
+file_editor
+main_exec
+
+*.DS_Store
+*.swp
